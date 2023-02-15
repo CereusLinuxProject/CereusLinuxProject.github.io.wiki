@@ -3,6 +3,7 @@ Cereus Linux by default uses the latest Long Term Support kernel (LTS). To insta
 
     # xbps-install -S linux5.15 linux5.15-headers
 
+## Install latest mainline kernel
 To install the latest mainline kernel, run:
 
     # xbps-install -S linux
