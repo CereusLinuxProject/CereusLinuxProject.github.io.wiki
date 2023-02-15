@@ -1,4 +1,3 @@
-# Kernel Management
 Cereus Linux by default uses the latest Long Term Support kernel (LTS). To install any other kernel packaged in Void repositories and its headers, run, for example:
 
     # xbps-install -S linux5.15 linux5.15-headers
